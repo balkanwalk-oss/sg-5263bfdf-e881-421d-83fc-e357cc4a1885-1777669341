@@ -8,10 +8,15 @@ export default function Contact() {
       <main className="min-h-screen">
         <section className="py-24 bg-background">
           <div className="max-w-3xl mx-auto px-6 lg:px-8">
-            <h1 className="text-5xl font-bold text-primary mb-8">Контакты</h1>
-            <p className="text-xl text-foreground mb-16">
-              Связаться со мной можно по email или через Telegram.
-            </p>
+            <div className="mb-16">
+              <div className="inline-block">
+                <div className="h-0.5 bg-accent/60 w-16 mb-4"></div>
+                <h1 className="text-5xl font-bold text-primary mb-8">Контакты</h1>
+              </div>
+              <p className="text-xl text-secondary">
+                Связаться со мной можно по email или через Telegram.
+              </p>
+            </div>
 
             <div className="space-y-12">
               <div className="grid md:grid-cols-2 gap-8">
@@ -21,7 +26,7 @@ export default function Contact() {
                   </h3>
                   <a
                     href="mailto:contact@example.com"
-                    className="text-xl text-primary hover:text-secondary transition-colors block"
+                    className="text-xl text-primary hover:text-accent transition-colors block"
                   >
                     contact@example.com
                   </a>
@@ -35,7 +40,7 @@ export default function Contact() {
                     href="https://t.me/username"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xl text-primary hover:text-secondary transition-colors block"
+                    className="text-xl text-primary hover:text-accent transition-colors block"
                   >
                     @username
                   </a>
@@ -58,7 +63,7 @@ export default function Contact() {
                       type="text"
                       id="name"
                       name="name"
-                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
+                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent transition-all"
                       placeholder="Ваше имя"
                     />
                   </div>
@@ -74,7 +79,7 @@ export default function Contact() {
                       type="email"
                       id="email"
                       name="email"
-                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
+                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent transition-all"
                       placeholder="your@email.com"
                     />
                   </div>
@@ -90,7 +95,7 @@ export default function Contact() {
                       type="text"
                       id="subject"
                       name="subject"
-                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
+                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent transition-all"
                       placeholder="Тема обращения"
                     />
                   </div>
@@ -106,14 +111,14 @@ export default function Contact() {
                       id="message"
                       name="message"
                       rows={6}
-                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all resize-none"
+                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent transition-all resize-none"
                       placeholder="Ваше сообщение"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full md:w-auto px-8 py-3 bg-accent text-dark font-medium rounded-lg hover:opacity-90 transition-opacity"
+                    className="w-full md:w-auto px-8 py-3 bg-primary text-primary-foreground font-medium rounded-lg hover:bg-secondary transition-colors"
                   >
                     Отправить
                   </button>

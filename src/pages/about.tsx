@@ -8,9 +8,14 @@ export default function About() {
       <main className="min-h-screen">
         <section className="py-24 bg-background">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <h1 className="text-5xl font-bold text-primary mb-12">
-              Евгения Тополова
-            </h1>
+            <div className="text-center mb-12">
+              <div className="inline-block">
+                <div className="h-0.5 bg-accent/60 w-16 mx-auto mb-4"></div>
+                <h1 className="text-5xl font-bold text-primary">
+                  Евгения Тополова
+                </h1>
+              </div>
+            </div>
 
             <div className="prose prose-lg max-w-none space-y-8">
               <div>

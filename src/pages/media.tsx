@@ -8,12 +8,17 @@ export default function Media() {
       <main className="min-h-screen">
         <section className="py-24 bg-background">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            <h1 className="text-5xl font-bold text-primary mb-8">
-              Видео / Медиа
-            </h1>
-            <p className="text-xl text-foreground max-w-3xl mb-16">
-              Выступления, интервью и образовательные материалы.
-            </p>
+            <div className="mb-16">
+              <div className="inline-block">
+                <div className="h-0.5 bg-accent/60 w-16 mb-4"></div>
+                <h1 className="text-5xl font-bold text-primary mb-8">
+                  Видео / Медиа
+                </h1>
+              </div>
+              <p className="text-xl text-secondary max-w-3xl">
+                Выступления, интервью и образовательные материалы.
+              </p>
+            </div>
 
             <div className="space-y-16">
               <div>
