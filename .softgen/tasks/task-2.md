@@ -1,6 +1,6 @@
 ---
 title: Homepage sections - Directions + Projects
-status: todo
+status: done
 priority: high
 type: feature
 tags: [homepage, content]
@@ -11,24 +11,22 @@ position: 2
 
 ## Notes
 
-Two main content sections for homepage:
+Add Directions (3-column grid) and Projects (card grid) sections to homepage.
 
-1. **Направления** (Directions): 3-column layout with titles and descriptions for Communications/Management, Clear Thinking, and Adult Learning.
+Directions: 3 areas of expertise with titles and descriptions.
 
-2. **Проекты** (Projects): Card grid displaying 4 projects (Кот Мёбиуса, Поток дня, Лаборатория дискурса, Гибкое обучение) — each card shows title, description, audience ("для кого"), status, optional link.
-
-Content in Russian. Clean grid layout with generous spacing.
+Projects: 4 project cards with title, description, audience, status badge. No links for now (can add in detailed Projects page later).
 
 ## Checklist
 
-- [ ] Create Directions section component: 3 columns with titles + descriptions
-- [ ] Create ProjectCard component: title, description, audience, status badge, optional link button
-- [ ] Create Projects section with 4 project cards
-- [ ] Add sections to index.tsx below Hero
-- [ ] Style cards with subtle borders, hover states
+- [x] Create Directions component with 3-column grid
+- [x] Create ProjectCard component with all required fields (title, description, audience, status)
+- [x] Create Projects component with 4 project cards
+- [x] Add both sections to index.tsx
+- [x] Style cards with subtle hover effects and status badges
 
 ## Acceptance
 
-- Directions section displays 3 columns clearly on desktop, stacks on mobile
-- Projects section shows 4 cards with all required fields (title, description, audience, status)
+- Directions displays 3 areas in a responsive grid
+- Projects displays 4 cards with all required fields (title, description, audience, status)
 - Cards have clean design with subtle hover effects

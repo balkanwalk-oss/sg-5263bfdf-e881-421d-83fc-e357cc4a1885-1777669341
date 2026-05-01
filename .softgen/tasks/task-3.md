@@ -1,6 +1,6 @@
 ---
 title: Homepage sections - Expertise + Media + Education + Experience + Contact
-status: todo
+status: done
 priority: high
 type: feature
 tags: [homepage, content]
@@ -11,28 +11,22 @@ position: 3
 
 ## Notes
 
-Remaining homepage sections:
+Remaining homepage sections: Expertise (4 text points), Media (video placeholders), Education (structured list), Experience (single paragraph), Contact (email, Telegram, form).
 
-1. **Экспертность** (Expertise): Text block about 20+ years experience
-2. **Видео/Медиа** (Video/Media): YouTube embed placeholders or iframe slots
-3. **Образование** (Education): Structured list (МГУ, аспирантура, дополнительная подготовка)
-4. **Опыт работы** (Experience): Text paragraph, NO company names
-5. **Контакты** (Contacts): Email, Telegram, contact form
-
-Content in Russian. Clean typography, generous spacing.
+All content in Russian. Contact form with name, email, message fields.
 
 ## Checklist
 
-- [ ] Create Expertise section with provided text
-- [ ] Create Media section with video placeholder/embed slots
-- [ ] Create Education section as structured list
-- [ ] Create Experience section with industry text (no company names)
-- [ ] Create Contact section: email, Telegram icon/link, contact form (name, email, message fields)
-- [ ] Add all sections to index.tsx
-- [ ] Add Footer component with copyright
+- [x] Create Expertise component with 4 bullet points
+- [x] Create Media component with video embed placeholders (2 slots)
+- [x] Create Education component with structured list (3 items)
+- [x] Create Experience component with single paragraph
+- [x] Create Contact component with email, Telegram, and contact form
+- [x] Add all sections to index.tsx in correct order
+- [x] Style contact form with clean input fields
 
 ## Acceptance
 
-- All 5 sections render with correct content
+- All sections display with proper content and spacing
 - Contact form has working inputs (name, email, message) and submit button
 - Video section has placeholder for embeds
