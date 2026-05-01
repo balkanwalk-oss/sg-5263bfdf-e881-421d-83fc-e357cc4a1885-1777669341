@@ -34,9 +34,14 @@ export function Projects() {
   return (
     <section className="py-24 bg-muted/30">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <h2 className="text-4xl font-bold text-primary text-center mb-16">
-          Проекты
-        </h2>
+        <div className="text-center mb-16">
+          <div className="inline-block">
+            <div className="h-0.5 bg-accent/60 w-16 mx-auto mb-4"></div>
+            <h2 className="text-4xl font-bold text-primary">
+              Проекты
+            </h2>
+          </div>
+        </div>
 
         <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
           {projects.map((project, index) => (

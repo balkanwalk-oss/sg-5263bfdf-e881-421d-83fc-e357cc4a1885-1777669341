@@ -1,46 +1,49 @@
 export function Contact() {
   return (
     <section className="py-24 bg-background">
-      <div className="max-w-3xl mx-auto px-6 lg:px-8">
-        <h2 className="text-4xl font-bold text-primary text-center mb-16">
-          Контакты
-        </h2>
+      <div className="max-w-5xl mx-auto px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <div className="inline-block">
+            <div className="h-0.5 bg-accent/60 w-16 mx-auto mb-4"></div>
+            <h2 className="text-4xl font-bold text-primary">
+              Контакты
+            </h2>
+          </div>
+        </div>
 
-        <div className="space-y-8">
-          <div className="grid md:grid-cols-2 gap-6">
-            <div className="space-y-2">
-              <h3 className="text-sm font-semibold text-text-secondary uppercase tracking-wide">
+        <div className="grid md:grid-cols-2 gap-12">
+          <div className="space-y-6">
+            <div>
+              <h3 className="text-lg font-semibold text-primary mb-2">
                 Email
               </h3>
               <a
                 href="mailto:contact@example.com"
-                className="text-lg text-primary hover:text-secondary transition-colors"
+                className="text-secondary hover:text-accent transition-colors"
               >
                 contact@example.com
               </a>
             </div>
 
-            <div className="space-y-2">
-              <h3 className="text-sm font-semibold text-text-secondary uppercase tracking-wide">
+            <div>
+              <h3 className="text-lg font-semibold text-primary mb-2">
                 Telegram
               </h3>
               <a
                 href="https://t.me/username"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-lg text-primary hover:text-secondary transition-colors"
+                className="text-secondary hover:text-accent transition-colors"
               >
                 @username
               </a>
             </div>
           </div>
 
-          <div className="pt-8 border-t border-border">
+          <div>
             <form className="space-y-6">
               <div>
                 <label
                   htmlFor="name"
-                  className="block text-sm font-medium text-foreground mb-2"
+                  className="block text-sm font-medium text-primary mb-2"
                 >
                   Имя
                 </label>
@@ -48,15 +51,14 @@ export function Contact() {
                   type="text"
                   id="name"
                   name="name"
-                  className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
-                  placeholder="Ваше имя"
+                  className="w-full px-4 py-3 border border-border rounded-md focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent transition-colors"
                 />
               </div>
 
               <div>
                 <label
                   htmlFor="email"
-                  className="block text-sm font-medium text-foreground mb-2"
+                  className="block text-sm font-medium text-primary mb-2"
                 >
                   Email
                 </label>
@@ -64,15 +66,14 @@ export function Contact() {
                   type="email"
                   id="email"
                   name="email"
-                  className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
-                  placeholder="your@email.com"
+                  className="w-full px-4 py-3 border border-border rounded-md focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent transition-colors"
                 />
               </div>
 
               <div>
                 <label
                   htmlFor="message"
-                  className="block text-sm font-medium text-foreground mb-2"
+                  className="block text-sm font-medium text-primary mb-2"
                 >
                   Сообщение
                 </label>
@@ -80,14 +81,13 @@ export function Contact() {
                   id="message"
                   name="message"
                   rows={5}
-                  className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all resize-none"
-                  placeholder="Ваше сообщение"
-                />
+                  className="w-full px-4 py-3 border border-border rounded-md focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent transition-colors resize-none"
+                ></textarea>
               </div>
 
               <button
                 type="submit"
-                className="w-full md:w-auto px-8 py-3 bg-accent text-dark font-medium rounded-lg hover:opacity-90 transition-opacity"
+                className="w-full px-8 py-3 text-base font-medium text-primary-foreground bg-primary hover:bg-secondary rounded-md transition-colors"
               >
                 Отправить
               </button>

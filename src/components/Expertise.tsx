@@ -9,9 +9,14 @@ export function Expertise() {
   return (
     <section className="py-24 bg-background">
       <div className="max-w-5xl mx-auto px-6 lg:px-8">
-        <h2 className="text-4xl font-bold text-primary text-center mb-16">
-          Экспертность
-        </h2>
+        <div className="text-center mb-16">
+          <div className="inline-block">
+            <div className="h-0.5 bg-accent/60 w-16 mx-auto mb-4"></div>
+            <h2 className="text-4xl font-bold text-primary">
+              Экспертность
+            </h2>
+          </div>
+        </div>
 
         <div className="space-y-6">
           {points.map((point, index) => (

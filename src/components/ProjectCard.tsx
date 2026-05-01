@@ -25,7 +25,7 @@ export function ProjectCard({
   };
 
   return (
-    <div className="group border border-border rounded-lg p-6 hover:border-primary transition-colors bg-card h-full flex flex-col">
+    <div className="group border border-border rounded-lg p-6 hover:border-accent transition-colors bg-card h-full flex flex-col">
       <div className="flex-1 space-y-4">
         <div className="flex items-start justify-between gap-4">
           <h3 className="text-xl font-semibold text-primary group-hover:text-secondary transition-colors">
@@ -47,7 +47,7 @@ export function ProjectCard({
         <div className="mt-6 pt-6 border-t border-border">
           <Link
             href={link}
-            className="text-sm font-medium text-primary hover:text-secondary transition-colors inline-flex items-center gap-2"
+            className="text-sm font-medium text-primary hover:text-accent transition-colors inline-flex items-center gap-2"
           >
             Подробнее
             <svg
