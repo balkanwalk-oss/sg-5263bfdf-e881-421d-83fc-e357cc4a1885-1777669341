@@ -13,11 +13,11 @@ position: 1
 
 Foundational setup: design system (colors, fonts), site navigation, homepage hero section with Evgenia's name, headline, subtext, and CTA buttons.
 
-Colors: deep blue-gray primary (#2F3A44), muted blue-gray secondary (#5A6B7A), bright green accent (#7CFF6B) used sparingly, light blue-gray background (#F7F8FA).
+Colors: deep blue-gray primary (#2F3A44), muted blue-gray secondary (#5A6B7A), warm gold accent (#C2A15F), bright green signature (#7CFF6B) used sparingly, light blue-gray background (#F7F8FA).
 
 Fonts: Newsreader (headings) + Source Serif 4 (body).
 
-Hero content in Russian. Navigation links to sections/pages.
+Hero content in Russian. Navigation links to sections/pages. Primary buttons use deep blue-gray, gold accents for section markers and hover states.
 
 ## Checklist
 
@@ -30,6 +30,6 @@ Hero content in Russian. Navigation links to sections/pages.
 
 ## Acceptance
 
-- Colors and typography match the brief (deep blue-gray, bright green accent, Newsreader + Source Serif 4)
+- Colors and typography match the brief (deep blue-gray, muted blue-gray, warm gold accent, Newsreader + Source Serif 4)
 - Hero displays name, headline, subtext, and two CTA buttons clearly
 - Navigation links are present and styled professionally
