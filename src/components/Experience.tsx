@@ -1,6 +1,6 @@
 export function Experience() {
   return (
-    <section className="py-24 bg-background">
+    <section className="py-24 bg-bg-subtle border-t-4 border-primary">
       <div className="max-w-5xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-16">
           <div className="inline-block">
@@ -15,12 +15,15 @@ export function Experience() {
           </div>
         </div>
 
-        <div className="bg-primary/[0.02] border border-border rounded-lg p-8 lg:p-12">
-          <p className="text-lg text-foreground leading-relaxed text-center max-w-3xl mx-auto">
-            Опыт работы с организациями из различных отраслей: банки,
-            промышленность, IT, телеком, фарма, ритейл, образование,
-            государственные структуры.
-          </p>
+        <div className="bg-white border-2 border-primary/20 rounded-lg overflow-hidden">
+          <div className="h-1 bg-primary"></div>
+          <div className="p-8 lg:p-12">
+            <p className="text-lg text-foreground leading-relaxed text-center max-w-3xl mx-auto">
+              Опыт работы с организациями из различных отраслей: банки,
+              промышленность, IT, телеком, фарма, ритейл, образование,
+              государственные структуры.
+            </p>
+          </div>
         </div>
       </div>
     </section>
