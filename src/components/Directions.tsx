@@ -18,11 +18,16 @@ export function Directions() {
   ];
 
   return (
-    <section className="py-24 bg-background">
+    <section className="py-24 bg-bg-subtle">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <h2 className="text-4xl font-bold text-primary text-center mb-16">
-          Направления
-        </h2>
+        <div className="text-center mb-16">
+          <div className="inline-block">
+            <div className="h-0.5 bg-accent/60 w-16 mx-auto mb-4"></div>
+            <h2 className="text-4xl font-bold text-primary">
+              Направления
+            </h2>
+          </div>
+        </div>
 
         <div className="grid md:grid-cols-3 gap-8 lg:gap-12">
           {directions.map((direction, index) => (
@@ -30,7 +35,7 @@ export function Directions() {
               <h3 className="text-xl font-semibold text-primary">
                 {direction.title}
               </h3>
-              <p className="text-foreground leading-relaxed">
+              <p className="text-secondary leading-relaxed">
                 {direction.description}
               </p>
             </div>

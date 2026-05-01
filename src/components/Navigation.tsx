@@ -43,7 +43,7 @@ export function Navigation() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`text-sm font-medium transition-colors hover:text-primary ${
+                  className={`text-sm font-medium transition-colors hover:text-accent ${
                     router.pathname === link.href
                       ? "text-primary"
                       : "text-text-secondary"
@@ -56,7 +56,7 @@ export function Navigation() {
 
             <Link
               href={languageToggle.href}
-              className="text-sm font-medium text-text-secondary hover:text-primary transition-colors border border-border px-3 py-1 rounded"
+              className="text-sm font-medium text-text-secondary hover:text-accent transition-colors border border-accent/40 px-3 py-1 rounded hover:border-accent"
             >
               {languageToggle.label}
             </Link>

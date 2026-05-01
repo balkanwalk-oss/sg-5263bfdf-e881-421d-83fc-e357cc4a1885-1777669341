@@ -28,7 +28,7 @@ export function Hero() {
                 fill="none"
                 stroke="currentColor"
                 strokeWidth="0.3"
-                className="text-secondary"
+                className="text-accent/30"
               />
             </pattern>
           </defs>
@@ -38,9 +38,12 @@ export function Hero() {
 
       <div className="relative max-w-5xl mx-auto px-6 lg:px-8 py-24 lg:py-32">
         <div className="text-center space-y-8">
-          <h1 className="text-5xl lg:text-6xl font-bold text-primary tracking-tight">
-            Евгения Тополова
-          </h1>
+          <div className="inline-block">
+            <h1 className="text-5xl lg:text-6xl font-bold text-primary tracking-tight">
+              Евгения Тополова
+            </h1>
+            <div className="h-0.5 bg-accent/40 mt-4 mx-auto w-24"></div>
+          </div>
 
           <p className="text-2xl lg:text-3xl font-display font-semibold text-secondary max-w-3xl mx-auto">
             Психология коммуникаций, управления и информационной среды
@@ -60,13 +63,13 @@ export function Hero() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8">
             <Link
               href="/projects"
-              className="inline-flex items-center justify-center px-8 py-3 text-base font-medium text-accent-foreground bg-accent hover:bg-accent/90 rounded-md transition-colors min-w-[160px]"
+              className="inline-flex items-center justify-center px-8 py-3 text-base font-medium text-primary-foreground bg-primary hover:bg-secondary rounded-md transition-colors min-w-[160px]"
             >
               Проекты
             </Link>
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center px-8 py-3 text-base font-medium text-primary bg-background border border-border hover:bg-muted rounded-md transition-colors min-w-[160px]"
+              className="inline-flex items-center justify-center px-8 py-3 text-base font-medium text-primary bg-background border border-accent/60 hover:border-accent hover:bg-muted/30 rounded-md transition-colors min-w-[160px]"
             >
               Связаться
             </Link>
