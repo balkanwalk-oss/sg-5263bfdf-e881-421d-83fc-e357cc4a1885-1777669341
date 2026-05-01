@@ -42,14 +42,18 @@ export default function Projects() {
     <>
       <Navigation />
       <main className="min-h-screen">
-        <section className="py-24 bg-background">
+        <section className="py-24 bg-gradient-to-b from-bg-subtle to-background">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="mb-16">
               <div className="inline-block">
-                <div className="h-0.5 bg-accent/60 w-16 mb-4"></div>
+                <div className="flex items-center gap-2 mb-4">
+                  <div className="h-0.5 bg-accent w-8"></div>
+                  <div className="w-1.5 h-1.5 rounded-full bg-signature"></div>
+                  <div className="h-0.5 bg-accent w-8"></div>
+                </div>
                 <h1 className="text-5xl font-bold text-primary mb-8">Проекты</h1>
               </div>
-              <p className="text-xl text-secondary max-w-3xl">
+              <p className="text-xl text-secondary max-w-3xl leading-relaxed">
                 Мои проекты объединяют исследование мышления, коммуникации и того, 
                 как люди воспринимают информацию в цифровой среде.
               </p>
