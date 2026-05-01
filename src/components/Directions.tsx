@@ -18,7 +18,7 @@ export function Directions() {
   ];
 
   return (
-    <section className="py-24 bg-primary/[0.02]">
+    <section className="py-24 bg-background border-t-4 border-primary">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-16">
           <div className="inline-block">
@@ -37,9 +37,10 @@ export function Directions() {
           {directions.map((direction, index) => (
             <div 
               key={index} 
-              className="group bg-background border border-border hover:border-accent/40 rounded-lg p-8 transition-all hover:shadow-sm"
+              className="group bg-white border-2 border-primary/10 hover:border-primary/30 rounded-lg overflow-hidden transition-all hover:shadow-md"
             >
-              <div className="space-y-4">
+              <div className="h-1 bg-primary"></div>
+              <div className="p-8 space-y-4">
                 <div className="inline-block">
                   <h3 className="text-xl font-semibold text-primary mb-2">
                     {direction.title}

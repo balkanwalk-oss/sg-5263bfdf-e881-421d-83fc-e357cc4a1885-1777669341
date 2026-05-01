@@ -7,7 +7,7 @@ export function Media() {
   ];
 
   return (
-    <section className="py-24 bg-primary/[0.02]">
+    <section className="py-24 bg-bg-subtle border-t-4 border-primary">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-16">
           <div className="inline-block">
@@ -26,12 +26,13 @@ export function Media() {
           {videos.map((video, index) => (
             <div 
               key={index}
-              className="group bg-background border-2 border-border hover:border-accent/40 rounded-lg overflow-hidden transition-all hover:shadow-md"
+              className="group bg-white border-2 border-primary/20 hover:border-primary/40 rounded-lg overflow-hidden transition-all hover:shadow-md"
             >
+              <div className="h-1 bg-primary"></div>
               {/* Video placeholder */}
               <div className="aspect-video bg-gradient-to-br from-primary/5 to-secondary/5 flex items-center justify-center relative">
                 {/* Play icon */}
-                <div className="w-16 h-16 rounded-full bg-primary/10 border-2 border-primary/20 flex items-center justify-center group-hover:bg-primary/20 group-hover:border-primary/30 transition-all">
+                <div className="w-16 h-16 rounded-full bg-primary/10 border-2 border-primary/30 flex items-center justify-center group-hover:bg-primary/20 group-hover:border-primary/40 transition-all">
                   <svg
                     className="w-6 h-6 text-primary ml-1"
                     fill="currentColor"
@@ -42,13 +43,13 @@ export function Media() {
                 </div>
                 {/* Corner accent */}
                 <div className="absolute top-3 right-3 w-8 h-8">
-                  <div className="w-full h-0.5 bg-accent/30"></div>
-                  <div className="w-0.5 h-full bg-accent/30 ml-auto"></div>
+                  <div className="w-full h-0.5 bg-accent/40"></div>
+                  <div className="w-0.5 h-full bg-accent/40 ml-auto"></div>
                 </div>
               </div>
               
               {/* Video info */}
-              <div className="p-4 border-t border-border">
+              <div className="p-4 bg-primary/5">
                 <p className="text-sm font-medium text-primary">{video.title}</p>
                 <p className="text-xs text-text-secondary mt-1">{video.description}</p>
               </div>

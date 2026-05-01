@@ -21,33 +21,33 @@ export function ProjectCard({
     if (normalized.includes("запуск") || normalized.includes("launching")) {
       return { 
         variant: "default" as const, 
-        className: "bg-primary/10 text-primary border-primary/20 font-medium"
+        className: "bg-primary text-white font-medium"
       };
     }
     if (normalized.includes("разработк") || normalized.includes("development")) {
       return { 
         variant: "secondary" as const, 
-        className: "bg-secondary/10 text-secondary border-secondary/20 font-medium"
+        className: "bg-accent/20 text-primary border border-accent/40 font-medium"
       };
     }
     if (normalized.includes("концепция") || normalized.includes("concept")) {
       return { 
         variant: "outline" as const, 
-        className: "bg-accent/5 text-accent border-accent/30 font-medium"
+        className: "bg-secondary/10 text-secondary border border-secondary/30 font-medium"
       };
     }
     return { 
       variant: "secondary" as const, 
-      className: "bg-secondary/10 text-secondary border-secondary/20 font-medium"
+      className: "bg-secondary/10 text-secondary border border-secondary/30 font-medium"
     };
   };
 
   const statusConfig = getStatusConfig(status);
 
   return (
-    <div className="group bg-background border-2 border-border hover:border-accent/40 rounded-lg overflow-hidden transition-all hover:shadow-md h-full flex flex-col">
-      {/* Subtle top accent line */}
-      <div className="h-1 bg-gradient-to-r from-transparent via-accent/30 to-transparent group-hover:via-accent/50 transition-all"></div>
+    <div className="group bg-white border-2 border-primary/20 hover:border-primary/40 rounded-lg overflow-hidden transition-all hover:shadow-lg h-full flex flex-col">
+      {/* Blue-gray header strip */}
+      <div className="h-2 bg-gradient-to-r from-primary via-primary to-accent"></div>
       
       <div className="p-6 flex-1 flex flex-col">
         <div className="flex-1 space-y-4">

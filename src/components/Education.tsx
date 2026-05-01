@@ -6,7 +6,7 @@ export function Education() {
   ];
 
   return (
-    <section className="py-24 bg-background">
+    <section className="py-24 bg-background border-t-4 border-primary">
       <div className="max-w-5xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-16">
           <div className="inline-block">
@@ -21,17 +21,20 @@ export function Education() {
           </div>
         </div>
 
-        <div className="bg-primary/[0.02] border border-border rounded-lg p-8">
-          <ul className="space-y-6">
-            {items.map((item, index) => (
-              <li key={index} className="flex items-start gap-4">
-                <div className="flex-shrink-0 mt-2">
-                  <div className="w-1.5 h-1.5 rounded-full bg-accent"></div>
-                </div>
-                <span className="text-lg text-foreground leading-relaxed">{item}</span>
-              </li>
-            ))}
-          </ul>
+        <div className="bg-white border-2 border-primary/20 rounded-lg overflow-hidden">
+          <div className="h-1 bg-primary"></div>
+          <div className="p-8">
+            <ul className="space-y-6">
+              {items.map((item, index) => (
+                <li key={index} className="flex items-start gap-4">
+                  <div className="flex-shrink-0 mt-2">
+                    <div className="w-1.5 h-1.5 rounded-full bg-accent"></div>
+                  </div>
+                  <span className="text-lg text-foreground leading-relaxed">{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     </section>

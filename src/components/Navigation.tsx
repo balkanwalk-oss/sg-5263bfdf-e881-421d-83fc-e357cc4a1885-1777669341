@@ -27,12 +27,12 @@ export function Navigation() {
   };
 
   return (
-    <nav className="border-b border-border/60 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80 sticky top-0 z-50 shadow-sm">
+    <nav className="bg-primary shadow-md sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <Link
             href={isEnglish ? "/en" : "/"}
-            className="font-display text-lg font-bold text-primary hover:text-primary/80 transition-colors"
+            className="font-display text-lg font-bold text-white hover:text-accent transition-colors"
           >
             {isEnglish ? "Evgenia Topolova" : "Евгения Тополова"}
           </Link>
@@ -45,8 +45,8 @@ export function Navigation() {
                   href={link.href}
                   className={`text-sm font-medium transition-colors relative group ${
                     router.pathname === link.href
-                      ? "text-primary"
-                      : "text-text-secondary hover:text-accent"
+                      ? "text-white"
+                      : "text-white/70 hover:text-accent"
                   }`}
                 >
                   {link.label}
@@ -62,7 +62,7 @@ export function Navigation() {
 
             <Link
               href={languageToggle.href}
-              className="text-sm font-medium text-text-secondary hover:text-accent transition-colors border-2 border-accent/30 hover:border-accent px-3 py-1.5 rounded-md"
+              className="text-sm font-medium text-white/70 hover:text-accent transition-colors border-2 border-accent/40 hover:border-accent px-3 py-1.5 rounded-md"
             >
               {languageToggle.label}
             </Link>
