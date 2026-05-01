@@ -32,44 +32,44 @@ export default function EnProjects() {
   const getStatusConfig = (status: string) => {
     const normalized = status.toLowerCase();
     if (normalized.includes("launching")) {
-      return { className: "bg-primary/10 text-primary border-primary/20 font-medium" };
+      return { className: "bg-primary text-white font-medium" };
     }
     if (normalized.includes("development")) {
-      return { className: "bg-secondary/10 text-secondary border-secondary/20 font-medium" };
+      return { className: "bg-accent/20 text-primary border border-accent/40 font-medium" };
     }
     if (normalized.includes("concept")) {
-      return { className: "bg-accent/5 text-accent border-accent/30 font-medium" };
+      return { className: "bg-secondary/10 text-secondary border border-secondary/30 font-medium" };
     }
-    return { className: "bg-secondary/10 text-secondary border-secondary/20 font-medium" };
+    return { className: "bg-secondary/10 text-secondary border border-secondary/30 font-medium" };
   };
 
   return (
     <>
-      <nav className="border-b border-border/60 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80 sticky top-0 z-50 shadow-sm">
+      <nav className="bg-primary shadow-md sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <Link
               href="/en"
-              className="font-display text-lg font-bold text-primary hover:text-primary/80 transition-colors"
+              className="font-display text-lg font-bold text-white hover:text-accent transition-colors"
             >
               Evgenia Topolova
             </Link>
 
             <div className="flex items-center gap-8">
               <div className="hidden md:flex items-center gap-6">
-                <Link href="/en" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent relative group">
+                <Link href="/en" className="text-sm font-medium text-white/70 transition-colors hover:text-accent relative group">
                   Home
                   <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                 </Link>
-                <Link href="/en/about" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent relative group">
+                <Link href="/en/about" className="text-sm font-medium text-white/70 transition-colors hover:text-accent relative group">
                   About
                   <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                 </Link>
-                <Link href="/en/projects" className="text-sm font-medium text-primary transition-colors hover:text-accent relative group">
+                <Link href="/en/projects" className="text-sm font-medium text-white transition-colors hover:text-accent relative group">
                   Projects
                   <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent"></span>
                 </Link>
-                <Link href="/en/contact" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent relative group">
+                <Link href="/en/contact" className="text-sm font-medium text-white/70 transition-colors hover:text-accent relative group">
                   Contact
                   <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                 </Link>
@@ -77,7 +77,7 @@ export default function EnProjects() {
 
               <Link
                 href="/projects"
-                className="text-sm font-medium text-text-secondary hover:text-accent transition-colors border-2 border-accent/30 hover:border-accent px-3 py-1.5 rounded-md"
+                className="text-sm font-medium text-white/70 hover:text-accent transition-colors border-2 border-accent/40 hover:border-accent px-3 py-1.5 rounded-md"
               >
                 RU
               </Link>
@@ -108,8 +108,8 @@ export default function EnProjects() {
               {projects.map((project, index) => {
                 const statusConfig = getStatusConfig(project.status);
                 return (
-                  <div key={index} className="group bg-background border-2 border-border hover:border-accent/40 rounded-lg overflow-hidden transition-all hover:shadow-md h-full flex flex-col">
-                    <div className="h-1 bg-gradient-to-r from-transparent via-accent/30 to-transparent group-hover:via-accent/50 transition-all"></div>
+                  <div key={index} className="group bg-white border-2 border-primary/20 hover:border-primary/40 rounded-lg overflow-hidden transition-all hover:shadow-lg h-full flex flex-col">
+                    <div className="h-2 bg-gradient-to-r from-primary via-primary to-accent"></div>
                     
                     <div className="p-6 flex-1 flex flex-col">
                       <div className="flex-1 space-y-4">
@@ -140,29 +140,29 @@ export default function EnProjects() {
         </section>
       </main>
 
-      <footer className="border-t border-border/60 bg-primary/[0.02] mt-24">
+      <footer className="border-t-4 border-primary bg-primary/5 mt-24">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <div className="flex items-center gap-3">
               <div className="w-1 h-1 rounded-full bg-accent"></div>
-              <div className="text-sm text-text-secondary">
+              <div className="text-sm text-primary">
                 © 2026 Evgenia Topolova
               </div>
             </div>
             <div className="flex items-center gap-6">
-              <Link href="/en" className="text-sm text-text-secondary hover:text-accent transition-colors">
+              <Link href="/en" className="text-sm text-primary hover:text-accent transition-colors">
                 Home
               </Link>
-              <span className="text-text-secondary/30">•</span>
-              <Link href="/en/about" className="text-sm text-text-secondary hover:text-accent transition-colors">
+              <span className="text-primary/30">•</span>
+              <Link href="/en/about" className="text-sm text-primary hover:text-accent transition-colors">
                 About
               </Link>
-              <span className="text-text-secondary/30">•</span>
-              <Link href="/en/projects" className="text-sm text-text-secondary hover:text-accent transition-colors">
+              <span className="text-primary/30">•</span>
+              <Link href="/en/projects" className="text-sm text-primary hover:text-accent transition-colors">
                 Projects
               </Link>
-              <span className="text-text-secondary/30">•</span>
-              <Link href="/en/contact" className="text-sm text-text-secondary hover:text-accent transition-colors">
+              <span className="text-primary/30">•</span>
+              <Link href="/en/contact" className="text-sm text-primary hover:text-accent transition-colors">
                 Contact
               </Link>
             </div>

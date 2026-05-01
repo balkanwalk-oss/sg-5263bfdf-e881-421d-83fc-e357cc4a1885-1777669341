@@ -3,31 +3,31 @@ import Link from "next/link";
 export default function EnAbout() {
   return (
     <>
-      <nav className="border-b border-border/60 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80 sticky top-0 z-50 shadow-sm">
+      <nav className="bg-primary shadow-md sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <Link
               href="/en"
-              className="font-display text-lg font-bold text-primary hover:text-primary/80 transition-colors"
+              className="font-display text-lg font-bold text-white hover:text-accent transition-colors"
             >
               Evgenia Topolova
             </Link>
 
             <div className="flex items-center gap-8">
               <div className="hidden md:flex items-center gap-6">
-                <Link href="/en" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent relative group">
+                <Link href="/en" className="text-sm font-medium text-white/70 transition-colors hover:text-accent relative group">
                   Home
                   <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                 </Link>
-                <Link href="/en/about" className="text-sm font-medium text-primary transition-colors hover:text-accent relative group">
+                <Link href="/en/about" className="text-sm font-medium text-white transition-colors hover:text-accent relative group">
                   About
                   <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent"></span>
                 </Link>
-                <Link href="/en/projects" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent relative group">
+                <Link href="/en/projects" className="text-sm font-medium text-white/70 transition-colors hover:text-accent relative group">
                   Projects
                   <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                 </Link>
-                <Link href="/en/contact" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent relative group">
+                <Link href="/en/contact" className="text-sm font-medium text-white/70 transition-colors hover:text-accent relative group">
                   Contact
                   <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                 </Link>
@@ -35,7 +35,7 @@ export default function EnAbout() {
 
               <Link
                 href="/about"
-                className="text-sm font-medium text-text-secondary hover:text-accent transition-colors border-2 border-accent/30 hover:border-accent px-3 py-1.5 rounded-md"
+                className="text-sm font-medium text-white/70 hover:text-accent transition-colors border-2 border-accent/40 hover:border-accent px-3 py-1.5 rounded-md"
               >
                 RU
               </Link>
@@ -59,100 +59,112 @@ export default function EnAbout() {
             </div>
 
             <div className="space-y-12">
-              <div className="bg-background border border-border rounded-lg p-8 lg:p-10">
-                <div className="flex items-center gap-3 mb-6">
-                  <div className="w-1 h-6 bg-accent rounded-full"></div>
-                  <h2 className="text-2xl font-semibold text-primary">Background</h2>
+              <div className="bg-white border-2 border-primary/20 rounded-lg overflow-hidden">
+                <div className="h-1 bg-primary"></div>
+                <div className="p-8 lg:p-10">
+                  <div className="flex items-center gap-3 mb-6">
+                    <div className="w-1 h-6 bg-accent rounded-full"></div>
+                    <h2 className="text-2xl font-semibold text-primary">Background</h2>
+                  </div>
+                  <p className="text-foreground leading-relaxed text-lg">
+                    For over 20 years, I have worked in communication psychology, management, and adult learning. 
+                    My expertise is built at the intersection of management interaction, critical thinking, 
+                    information environment analysis, and educational program development.
+                  </p>
                 </div>
-                <p className="text-foreground leading-relaxed text-lg">
-                  For over 20 years, I have worked in communication psychology, management, and adult learning. 
-                  My expertise is built at the intersection of management interaction, critical thinking, 
-                  information environment analysis, and educational program development.
-                </p>
               </div>
 
-              <div className="bg-primary/[0.02] border border-border rounded-lg p-8 lg:p-10">
-                <div className="flex items-center gap-3 mb-6">
-                  <div className="w-1 h-6 bg-accent rounded-full"></div>
-                  <h2 className="text-2xl font-semibold text-primary">Areas of Work</h2>
+              <div className="bg-white border-2 border-primary/20 rounded-lg overflow-hidden">
+                <div className="h-1 bg-primary"></div>
+                <div className="p-8 lg:p-10">
+                  <div className="flex items-center gap-3 mb-6">
+                    <div className="w-1 h-6 bg-accent rounded-full"></div>
+                    <h2 className="text-2xl font-semibold text-primary">Areas of Work</h2>
+                  </div>
+                  <ul className="space-y-4">
+                    <li className="flex items-start gap-4">
+                      <div className="flex-shrink-0 mt-2">
+                        <div className="w-1.5 h-1.5 rounded-full bg-accent"></div>
+                      </div>
+                      <span className="text-foreground leading-relaxed text-lg">Communications & Management: negotiations, difficult conversations, management interaction, leadership development</span>
+                    </li>
+                    <li className="flex items-start gap-4">
+                      <div className="flex-shrink-0 mt-2">
+                        <div className="w-1.5 h-1.5 rounded-full bg-accent"></div>
+                      </div>
+                      <span className="text-foreground leading-relaxed text-lg">Critical Thinking: cognitive biases, decision-making, working with uncertainty</span>
+                    </li>
+                    <li className="flex items-start gap-4">
+                      <div className="flex-shrink-0 mt-2">
+                        <div className="w-1.5 h-1.5 rounded-full bg-accent"></div>
+                      </div>
+                      <span className="text-foreground leading-relaxed text-lg">Adult Learning: educational program design, thinking and communication skills development</span>
+                    </li>
+                    <li className="flex items-start gap-4">
+                      <div className="flex-shrink-0 mt-2">
+                        <div className="w-1.5 h-1.5 rounded-full bg-accent"></div>
+                      </div>
+                      <span className="text-foreground leading-relaxed text-lg">Information Environment Analysis: perception of information, discourse analysis, media literacy</span>
+                    </li>
+                  </ul>
                 </div>
-                <ul className="space-y-4">
-                  <li className="flex items-start gap-4">
-                    <div className="flex-shrink-0 mt-2">
-                      <div className="w-1.5 h-1.5 rounded-full bg-accent"></div>
-                    </div>
-                    <span className="text-foreground leading-relaxed text-lg">Communications & Management: negotiations, difficult conversations, management interaction, leadership development</span>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <div className="flex-shrink-0 mt-2">
-                      <div className="w-1.5 h-1.5 rounded-full bg-accent"></div>
-                    </div>
-                    <span className="text-foreground leading-relaxed text-lg">Critical Thinking: cognitive biases, decision-making, working with uncertainty</span>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <div className="flex-shrink-0 mt-2">
-                      <div className="w-1.5 h-1.5 rounded-full bg-accent"></div>
-                    </div>
-                    <span className="text-foreground leading-relaxed text-lg">Adult Learning: educational program design, thinking and communication skills development</span>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <div className="flex-shrink-0 mt-2">
-                      <div className="w-1.5 h-1.5 rounded-full bg-accent"></div>
-                    </div>
-                    <span className="text-foreground leading-relaxed text-lg">Information Environment Analysis: perception of information, discourse analysis, media literacy</span>
-                  </li>
-                </ul>
               </div>
 
-              <div className="bg-background border border-border rounded-lg p-8 lg:p-10">
-                <div className="flex items-center gap-3 mb-6">
-                  <div className="w-1 h-6 bg-accent rounded-full"></div>
-                  <h2 className="text-2xl font-semibold text-primary">Experience</h2>
+              <div className="bg-white border-2 border-primary/20 rounded-lg overflow-hidden">
+                <div className="h-1 bg-primary"></div>
+                <div className="p-8 lg:p-10">
+                  <div className="flex items-center gap-3 mb-6">
+                    <div className="w-1 h-6 bg-accent rounded-full"></div>
+                    <h2 className="text-2xl font-semibold text-primary">Experience</h2>
+                  </div>
+                  <p className="text-foreground leading-relaxed text-lg">
+                    Work with organizations across various industries: banking, industry, IT, telecom, 
+                    pharmaceuticals, retail, education, government.
+                  </p>
                 </div>
-                <p className="text-foreground leading-relaxed text-lg">
-                  Work with organizations across various industries: banking, industry, IT, telecom, 
-                  pharmaceuticals, retail, education, government.
-                </p>
               </div>
 
-              <div className="bg-primary/[0.02] border border-border rounded-lg p-8 lg:p-10">
-                <div className="flex items-center gap-3 mb-6">
-                  <div className="w-1 h-6 bg-accent rounded-full"></div>
-                  <h2 className="text-2xl font-semibold text-primary">Approach</h2>
+              <div className="bg-white border-2 border-primary/20 rounded-lg overflow-hidden">
+                <div className="h-1 bg-primary"></div>
+                <div className="p-8 lg:p-10">
+                  <div className="flex items-center gap-3 mb-6">
+                    <div className="w-1 h-6 bg-accent rounded-full"></div>
+                    <h2 className="text-2xl font-semibold text-primary">Approach</h2>
+                  </div>
+                  <p className="text-foreground leading-relaxed text-lg">
+                    My approach is based on deep understanding of psychological mechanisms of communication and thinking, 
+                    research, critical analysis, and practical application.
+                  </p>
                 </div>
-                <p className="text-foreground leading-relaxed text-lg">
-                  My approach is based on deep understanding of psychological mechanisms of communication and thinking, 
-                  research, critical analysis, and practical application.
-                </p>
               </div>
             </div>
           </div>
         </section>
       </main>
 
-      <footer className="border-t border-border/60 bg-primary/[0.02] mt-24">
+      <footer className="border-t-4 border-primary bg-primary/5 mt-24">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <div className="flex items-center gap-3">
               <div className="w-1 h-1 rounded-full bg-accent"></div>
-              <div className="text-sm text-text-secondary">
+              <div className="text-sm text-primary">
                 © 2026 Evgenia Topolova
               </div>
             </div>
             <div className="flex items-center gap-6">
-              <Link href="/en" className="text-sm text-text-secondary hover:text-accent transition-colors">
+              <Link href="/en" className="text-sm text-primary hover:text-accent transition-colors">
                 Home
               </Link>
-              <span className="text-text-secondary/30">•</span>
-              <Link href="/en/about" className="text-sm text-text-secondary hover:text-accent transition-colors">
+              <span className="text-primary/30">•</span>
+              <Link href="/en/about" className="text-sm text-primary hover:text-accent transition-colors">
                 About
               </Link>
-              <span className="text-text-secondary/30">•</span>
-              <Link href="/en/projects" className="text-sm text-text-secondary hover:text-accent transition-colors">
+              <span className="text-primary/30">•</span>
+              <Link href="/en/projects" className="text-sm text-primary hover:text-accent transition-colors">
                 Projects
               </Link>
-              <span className="text-text-secondary/30">•</span>
-              <Link href="/en/contact" className="text-sm text-text-secondary hover:text-accent transition-colors">
+              <span className="text-primary/30">•</span>
+              <Link href="/en/contact" className="text-sm text-primary hover:text-accent transition-colors">
                 Contact
               </Link>
             </div>
