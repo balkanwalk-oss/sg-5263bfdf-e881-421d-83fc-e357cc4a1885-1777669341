@@ -23,10 +23,10 @@ Hero content in Russian. Navigation links to sections/pages.
 
 - [x] Set up design system in globals.css (custom color variables, font imports)
 - [x] Configure tailwind.config.ts (register custom colors, fonts)
-- [ ] Create Navigation component with links to Home, About, Projects, Media, Contact, EN
-- [ ] Create Hero section: name "Евгения Тополова", headline, subtext, CTA buttons (Проекты, Связаться)
-- [ ] Update index.tsx with Navigation + Hero
-- [ ] Add subtle Möbius curve or ripple background pattern (SVG)
+- [x] Create Navigation component with links to Home, About, Projects, Media, Contact, EN
+- [x] Create Hero section: name "Евгения Тополова", headline, subtext, CTA buttons (Проекты, Связаться)
+- [x] Update index.tsx with Navigation + Hero
+- [x] Add subtle Möbius curve or ripple background pattern (SVG)
 
 ## Acceptance
 
