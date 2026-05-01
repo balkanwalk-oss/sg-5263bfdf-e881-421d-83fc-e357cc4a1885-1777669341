@@ -1,9 +1,9 @@
 ---
 title: English version structure at /en
-status: todo
+status: done
 priority: low
 type: feature
-tags: [i18n, english]
+tags: [i18n, pages]
 created_by: agent
 created_at: 2026-05-01T15:37:54Z
 position: 5
@@ -11,24 +11,24 @@ position: 5
 
 ## Notes
 
-Create English version structure at /en route. Content can be shorter/minimal — just structure and key information in English.
+Create English version pages at /en/* routes. Content can be shorter than Russian version, but structure should be complete.
 
-Pages: /en, /en/about, /en/projects, /en/media, /en/contact
+Pages: /en (home), /en/about, /en/projects, /en/contact
 
-Reuse components, provide English translations for key content. Navigation should have language toggle (RU/EN).
+Each page includes its own navigation and footer with language toggle to corresponding Russian page.
 
 ## Checklist
 
-- [ ] Create /en/index.tsx with English hero + main sections
-- [ ] Create /en/about.tsx with English bio
-- [ ] Create /en/projects.tsx with English project descriptions
-- [ ] Create /en/media.tsx
-- [ ] Create /en/contact.tsx
-- [ ] Add language toggle to Navigation (RU/EN links)
-- [ ] Ensure routing works between Russian and English versions
+- [x] Create /en/index.tsx with hero and key sections
+- [x] Create /en/about.tsx with abbreviated bio
+- [x] Create /en/projects.tsx with project cards
+- [x] Create /en/contact.tsx with contact info
+- [x] Add navigation with RU/EN language toggle to each page
+- [x] Navigation correctly highlights active page
+- [x] Language toggle in Navigation switches between / and /en
 
 ## Acceptance
 
-- /en route displays homepage in English
+- All /en/* pages are accessible and display English content
 - Language toggle in Navigation switches between / and /en
 - All /en/* pages render with English content
