@@ -46,6 +46,8 @@ const config: Config = {
         gold: "hsl(var(--gold))",
         dark: "hsl(var(--dark))",
         "text-secondary": "hsl(var(--text-secondary))",
+        signature: "hsl(var(--signature))",
+        "bg-subtle": "hsl(var(--bg-subtle))",
       },
       borderRadius: {
         lg: "var(--radius)",
