@@ -1,9 +1,9 @@
 ---
 title: Additional pages - About, Projects, Media, Contact
-status: todo
+status: done
 priority: medium
 type: feature
-tags: [pages]
+tags: [pages, content]
 created_by: agent
 created_at: 2026-05-01T15:37:54Z
 position: 4
@@ -11,26 +11,22 @@ position: 4
 
 ## Notes
 
-Create standalone pages:
+Create additional pages: About (extended bio + methodology), Projects (detailed project showcase), Media (video embeds + publications), Contact (full contact page with form).
 
-1. **/about** - Extended biography, methodology, deeper expertise details
-2. **/projects** - Detailed project showcase (expand on 4 main projects)
-3. **/media** - Video embeds, publications, talks
-4. **/contact** - Full contact page with form + info
-
-Content in Russian. Reuse components from homepage where applicable. Each page should have Navigation + Footer.
+All pages use Navigation + Footer. Content in Russian.
 
 ## Checklist
 
-- [ ] Create about.tsx: extended bio, methodology, detailed expertise
-- [ ] Create projects.tsx: detailed project pages or expanded cards
-- [ ] Create media.tsx: video gallery, publication links
-- [ ] Create contact.tsx: contact form + email/Telegram info
-- [ ] Ensure all pages have Navigation + Footer
-- [ ] Update Navigation component to highlight active page
+- [x] Create /about page with extended biography and methodology
+- [x] Create /projects page with detailed project cards
+- [x] Create /media page with video placeholders and publications section
+- [x] Create /contact page with contact info and form
+- [x] Ensure all pages include Navigation + Footer
+- [x] Each page has relevant content matching the brief
+- [x] Navigation shows active page state
 
 ## Acceptance
 
-- All 4 pages render with Navigation + Footer
-- Each page has relevant content matching the brief
-- Navigation shows active page state
+- All 4 pages are accessible and display correct content
+- Pages follow the same design system as homepage
+- Navigation and Footer are consistent across all pages

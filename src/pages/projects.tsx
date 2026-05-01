@@ -1,0 +1,64 @@
+import { Navigation } from "@/components/Navigation";
+import { Footer } from "@/components/Footer";
+import { ProjectCard } from "@/components/ProjectCard";
+
+export default function Projects() {
+  const projects = [
+    {
+      title: "Кот Мёбиуса",
+      description:
+        "Медийный проект о ясном мышлении, коммуникации и восприятии информации. " +
+        "Публикации, подкасты и образовательные материалы для широкой интеллектуальной аудитории.",
+      audience: "широкая интеллектуальная аудитория",
+      status: "запуск",
+    },
+    {
+      title: "Поток дня",
+      description:
+        "Инструмент для наблюдения за временем и вниманием. " +
+        "Помогает людям с проектной занятостью осознанно распределять внимание и управлять энергией.",
+      audience: "люди с проектной занятостью",
+      status: "в разработке",
+    },
+    {
+      title: "Лаборатория дискурса",
+      description:
+        "Исследовательская платформа анализа общественного дискурса. " +
+        "Методы и инструменты для систематического анализа публичной коммуникации и информационных потоков.",
+      audience: "исследователи и аналитики",
+      status: "в разработке",
+    },
+    {
+      title: "Гибкое обучение",
+      description:
+        "Методический проект о проектировании обучения для взрослых. " +
+        "Принципы, подходы и практики разработки образовательных программ с учётом особенностей взрослых учащихся.",
+      audience: "преподаватели и методисты",
+      status: "концепция",
+    },
+  ];
+
+  return (
+    <>
+      <Navigation />
+      <main className="min-h-screen">
+        <section className="py-24 bg-background">
+          <div className="max-w-7xl mx-auto px-6 lg:px-8">
+            <h1 className="text-5xl font-bold text-primary mb-8">Проекты</h1>
+            <p className="text-xl text-foreground max-w-3xl mb-16">
+              Мои проекты объединяют исследование мышления, коммуникации и того, 
+              как люди воспринимают информацию в цифровой среде.
+            </p>
+
+            <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
+              {projects.map((project, index) => (
+                <ProjectCard key={index} {...project} />
+              ))}
+            </div>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </>
+  );
+}
