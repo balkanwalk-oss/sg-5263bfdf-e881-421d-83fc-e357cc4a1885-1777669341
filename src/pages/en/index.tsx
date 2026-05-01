@@ -3,35 +3,39 @@ import Link from "next/link";
 export default function EnHome() {
   return (
     <>
-      <nav className="border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 sticky top-0 z-50">
+      <nav className="border-b border-border/60 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80 sticky top-0 z-50 shadow-sm">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <Link
               href="/en"
-              className="font-display text-lg font-semibold text-primary hover:text-secondary transition-colors"
+              className="font-display text-lg font-bold text-primary hover:text-primary/80 transition-colors"
             >
               Evgenia Topolova
             </Link>
 
             <div className="flex items-center gap-8">
               <div className="hidden md:flex items-center gap-6">
-                <Link href="/en" className="text-sm font-medium text-primary transition-colors hover:text-accent">
+                <Link href="/en" className="text-sm font-medium text-primary transition-colors hover:text-accent relative group">
                   Home
+                  <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent"></span>
                 </Link>
-                <Link href="/en/about" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent">
+                <Link href="/en/about" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent relative group">
                   About
+                  <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                 </Link>
-                <Link href="/en/projects" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent">
+                <Link href="/en/projects" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent relative group">
                   Projects
+                  <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                 </Link>
-                <Link href="/en/contact" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent">
+                <Link href="/en/contact" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent relative group">
                   Contact
+                  <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                 </Link>
               </div>
 
               <Link
                 href="/"
-                className="text-sm font-medium text-text-secondary hover:text-accent transition-colors border border-accent/40 px-3 py-1 rounded hover:border-accent"
+                className="text-sm font-medium text-text-secondary hover:text-accent transition-colors border-2 border-accent/30 hover:border-accent px-3 py-1.5 rounded-md"
               >
                 RU
               </Link>
@@ -41,13 +45,15 @@ export default function EnHome() {
       </nav>
 
       <main className="min-h-screen">
-        <section className="relative overflow-hidden bg-background">
-          <div className="absolute inset-0 opacity-[0.03]">
+        <section className="relative overflow-hidden bg-gradient-to-b from-bg-subtle to-background">
+          <div className="absolute inset-0 opacity-[0.06]">
             <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
               <defs>
-                <pattern id="mobius-en" x="0" y="0" width="200" height="200" patternUnits="userSpaceOnUse">
-                  <path d="M 100 50 Q 150 75 150 100 T 100 150 Q 50 125 50 100 T 100 50" fill="none" stroke="currentColor" strokeWidth="0.5" className="text-primary"/>
-                  <circle cx="100" cy="100" r="60" fill="none" stroke="currentColor" strokeWidth="0.3" className="text-accent/30"/>
+                <pattern id="mobius-en" x="0" y="0" width="400" height="400" patternUnits="userSpaceOnUse">
+                  <path d="M 200 100 Q 280 140 280 200 T 200 300 Q 120 260 120 200 T 200 100" fill="none" stroke="currentColor" strokeWidth="1" className="text-primary"/>
+                  <path d="M 150 150 Q 230 190 230 250 T 150 350" fill="none" stroke="currentColor" strokeWidth="0.8" className="text-secondary"/>
+                  <circle cx="200" cy="200" r="100" fill="none" stroke="currentColor" strokeWidth="0.5" className="text-accent/30"/>
+                  <circle cx="200" cy="200" r="140" fill="none" stroke="currentColor" strokeWidth="0.3" className="text-accent/20"/>
                 </pattern>
               </defs>
               <rect width="100%" height="100%" fill="url(#mobius-en)"/>
@@ -57,13 +63,17 @@ export default function EnHome() {
           <div className="relative max-w-5xl mx-auto px-6 lg:px-8 py-24 lg:py-32">
             <div className="text-center space-y-8">
               <div className="inline-block">
-                <h1 className="text-5xl lg:text-6xl font-bold text-primary tracking-tight">
+                <h1 className="text-5xl lg:text-6xl font-bold text-primary tracking-tight mb-4">
                   Evgenia Topolova
                 </h1>
-                <div className="h-0.5 bg-accent/40 mt-4 mx-auto w-24"></div>
+                <div className="flex items-center justify-center gap-2">
+                  <div className="h-0.5 bg-accent w-8"></div>
+                  <div className="w-1.5 h-1.5 rounded-full bg-signature"></div>
+                  <div className="h-0.5 bg-accent w-8"></div>
+                </div>
               </div>
 
-              <p className="text-2xl lg:text-3xl font-display font-semibold text-secondary max-w-3xl mx-auto">
+              <p className="text-2xl lg:text-3xl font-display font-semibold text-primary/90 max-w-3xl mx-auto leading-snug">
                 Psychology of Communications, Management, and Information Environment
               </p>
 
@@ -77,13 +87,13 @@ export default function EnHome() {
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8">
                 <Link
                   href="/en/projects"
-                  className="inline-flex items-center justify-center px-8 py-3 text-base font-medium text-primary-foreground bg-primary hover:bg-secondary rounded-md transition-colors min-w-[160px]"
+                  className="inline-flex items-center justify-center px-8 py-3.5 text-base font-medium text-primary-foreground bg-primary hover:bg-primary/90 rounded-lg transition-all shadow-sm hover:shadow-md min-w-[180px]"
                 >
                   Projects
                 </Link>
                 <Link
                   href="/en/contact"
-                  className="inline-flex items-center justify-center px-8 py-3 text-base font-medium text-primary bg-background border border-accent/60 hover:border-accent hover:bg-muted/30 rounded-md transition-colors min-w-[160px]"
+                  className="inline-flex items-center justify-center px-8 py-3.5 text-base font-medium text-primary bg-background border-2 border-primary/20 hover:border-accent hover:bg-muted/30 rounded-lg transition-all min-w-[180px]"
                 >
                   Contact
                 </Link>
@@ -92,63 +102,88 @@ export default function EnHome() {
           </div>
         </section>
 
-        <section className="py-24 bg-bg-subtle">
+        <section className="py-24 bg-primary/[0.02]">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="text-center mb-16">
               <div className="inline-block">
-                <div className="h-0.5 bg-accent/60 w-16 mx-auto mb-4"></div>
+                <div className="flex items-center justify-center gap-2 mb-4">
+                  <div className="h-0.5 bg-accent w-8"></div>
+                  <div className="w-1 h-1 rounded-full bg-accent"></div>
+                  <div className="h-0.5 bg-accent w-8"></div>
+                </div>
                 <h2 className="text-4xl font-bold text-primary">Areas of Expertise</h2>
               </div>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-8 lg:gap-12">
-              <div className="space-y-4">
-                <h3 className="text-xl font-semibold text-primary">
-                  Communications & Management
-                </h3>
-                <p className="text-secondary leading-relaxed">
-                  Management interaction, negotiations, difficult conversations, team leadership.
-                </p>
+            <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
+              <div className="group bg-background border border-border hover:border-accent/40 rounded-lg p-8 transition-all hover:shadow-sm">
+                <div className="space-y-4">
+                  <div className="inline-block">
+                    <h3 className="text-xl font-semibold text-primary mb-2">
+                      Communications & Management
+                    </h3>
+                    <div className="h-0.5 bg-accent/40 w-12 group-hover:w-16 transition-all"></div>
+                  </div>
+                  <p className="text-secondary leading-relaxed">
+                    Management interaction, negotiations, difficult conversations, team leadership.
+                  </p>
+                </div>
               </div>
 
-              <div className="space-y-4">
-                <h3 className="text-xl font-semibold text-primary">
-                  Critical Thinking
-                </h3>
-                <p className="text-secondary leading-relaxed">
-                  Cognitive biases, decision-making, critical thinking, working with uncertainty.
-                </p>
+              <div className="group bg-background border border-border hover:border-accent/40 rounded-lg p-8 transition-all hover:shadow-sm">
+                <div className="space-y-4">
+                  <div className="inline-block">
+                    <h3 className="text-xl font-semibold text-primary mb-2">
+                      Critical Thinking
+                    </h3>
+                    <div className="h-0.5 bg-accent/40 w-12 group-hover:w-16 transition-all"></div>
+                  </div>
+                  <p className="text-secondary leading-relaxed">
+                    Cognitive biases, decision-making, critical thinking, working with uncertainty.
+                  </p>
+                </div>
               </div>
 
-              <div className="space-y-4">
-                <h3 className="text-xl font-semibold text-primary">
-                  Adult Learning
-                </h3>
-                <p className="text-secondary leading-relaxed">
-                  Educational program development, corporate training, thinking and communication skills.
-                </p>
+              <div className="group bg-background border border-border hover:border-accent/40 rounded-lg p-8 transition-all hover:shadow-sm">
+                <div className="space-y-4">
+                  <div className="inline-block">
+                    <h3 className="text-xl font-semibold text-primary mb-2">
+                      Adult Learning
+                    </h3>
+                    <div className="h-0.5 bg-accent/40 w-12 group-hover:w-16 transition-all"></div>
+                  </div>
+                  <p className="text-secondary leading-relaxed">
+                    Educational program development, corporate training, thinking and communication skills.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
         </section>
       </main>
 
-      <footer className="bg-background border-t border-border">
+      <footer className="border-t border-border/60 bg-primary/[0.02] mt-24">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-8">
-            <p className="text-sm text-text-secondary">
-              © 2026 Evgenia Topolova. All rights reserved.
-            </p>
-            <div className="flex gap-6">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-6">
+            <div className="flex items-center gap-3">
+              <div className="w-1 h-1 rounded-full bg-accent"></div>
+              <div className="text-sm text-text-secondary">
+                © 2026 Evgenia Topolova
+              </div>
+            </div>
+            <div className="flex items-center gap-6">
               <Link href="/en" className="text-sm text-text-secondary hover:text-accent transition-colors">
                 Home
               </Link>
+              <span className="text-text-secondary/30">•</span>
               <Link href="/en/about" className="text-sm text-text-secondary hover:text-accent transition-colors">
                 About
               </Link>
+              <span className="text-text-secondary/30">•</span>
               <Link href="/en/projects" className="text-sm text-text-secondary hover:text-accent transition-colors">
                 Projects
               </Link>
+              <span className="text-text-secondary/30">•</span>
               <Link href="/en/contact" className="text-sm text-text-secondary hover:text-accent transition-colors">
                 Contact
               </Link>

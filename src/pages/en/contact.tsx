@@ -3,35 +3,39 @@ import Link from "next/link";
 export default function EnContact() {
   return (
     <>
-      <nav className="border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 sticky top-0 z-50">
+      <nav className="border-b border-border/60 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80 sticky top-0 z-50 shadow-sm">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <Link
               href="/en"
-              className="font-display text-lg font-semibold text-primary hover:text-secondary transition-colors"
+              className="font-display text-lg font-bold text-primary hover:text-primary/80 transition-colors"
             >
               Evgenia Topolova
             </Link>
 
             <div className="flex items-center gap-8">
               <div className="hidden md:flex items-center gap-6">
-                <Link href="/en" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent">
+                <Link href="/en" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent relative group">
                   Home
+                  <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                 </Link>
-                <Link href="/en/about" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent">
+                <Link href="/en/about" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent relative group">
                   About
+                  <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                 </Link>
-                <Link href="/en/projects" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent">
+                <Link href="/en/projects" className="text-sm font-medium text-text-secondary transition-colors hover:text-accent relative group">
                   Projects
+                  <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                 </Link>
-                <Link href="/en/contact" className="text-sm font-medium text-primary transition-colors hover:text-accent">
+                <Link href="/en/contact" className="text-sm font-medium text-primary transition-colors hover:text-accent relative group">
                   Contact
+                  <span className="absolute -bottom-[17px] left-0 right-0 h-0.5 bg-accent"></span>
                 </Link>
               </div>
 
               <Link
                 href="/contact"
-                className="text-sm font-medium text-text-secondary hover:text-accent transition-colors border border-accent/40 px-3 py-1 rounded hover:border-accent"
+                className="text-sm font-medium text-text-secondary hover:text-accent transition-colors border-2 border-accent/30 hover:border-accent px-3 py-1.5 rounded-md"
               >
                 RU
               </Link>
@@ -41,51 +45,75 @@ export default function EnContact() {
       </nav>
 
       <main className="min-h-screen">
-        <section className="py-24 bg-background">
-          <div className="max-w-3xl mx-auto px-6 lg:px-8">
+        <section className="py-24 bg-gradient-to-b from-bg-subtle to-background">
+          <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <div className="mb-16">
               <div className="inline-block">
-                <div className="h-0.5 bg-accent/60 w-16 mb-4"></div>
+                <div className="flex items-center gap-2 mb-4">
+                  <div className="h-0.5 bg-accent w-8"></div>
+                  <div className="w-1.5 h-1.5 rounded-full bg-signature"></div>
+                  <div className="h-0.5 bg-accent w-8"></div>
+                </div>
                 <h1 className="text-5xl font-bold text-primary mb-8">Contact</h1>
               </div>
-              <p className="text-xl text-secondary">
+              <p className="text-xl text-secondary leading-relaxed">
                 You can reach me via email or Telegram.
               </p>
             </div>
 
             <div className="space-y-12">
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="space-y-3">
-                  <h3 className="text-sm font-semibold text-text-secondary uppercase tracking-wide">
+              <div className="grid md:grid-cols-2 gap-6">
+                <div className="bg-background border-2 border-border hover:border-accent/40 rounded-lg p-6 transition-all">
+                  <h3 className="text-sm font-semibold text-text-secondary uppercase tracking-wide mb-3">
                     Email
                   </h3>
                   <a
                     href="mailto:contact@example.com"
-                    className="text-xl text-primary hover:text-accent transition-colors block"
+                    className="text-xl text-primary hover:text-accent transition-colors inline-flex items-center gap-2 group"
                   >
                     contact@example.com
+                    <svg 
+                      className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" 
+                      fill="none" 
+                      viewBox="0 0 24 24" 
+                      stroke="currentColor"
+                    >
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
                   </a>
                 </div>
 
-                <div className="space-y-3">
-                  <h3 className="text-sm font-semibold text-text-secondary uppercase tracking-wide">
+                <div className="bg-background border-2 border-border hover:border-accent/40 rounded-lg p-6 transition-all">
+                  <h3 className="text-sm font-semibold text-text-secondary uppercase tracking-wide mb-3">
                     Telegram
                   </h3>
                   <a
                     href="https://t.me/username"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xl text-primary hover:text-accent transition-colors block"
+                    className="text-xl text-primary hover:text-accent transition-colors inline-flex items-center gap-2 group"
                   >
                     @username
+                    <svg 
+                      className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" 
+                      fill="none" 
+                      viewBox="0 0 24 24" 
+                      stroke="currentColor"
+                    >
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
                   </a>
                 </div>
               </div>
 
-              <div className="pt-12 border-t border-border">
-                <h2 className="text-2xl font-semibold text-primary mb-8">
-                  Send a Message
-                </h2>
+              <div className="bg-background border-2 border-border rounded-lg p-8 lg:p-10">
+                <div className="flex items-center gap-3 mb-8">
+                  <div className="w-1 h-6 bg-accent rounded-full"></div>
+                  <h2 className="text-2xl font-semibold text-primary">
+                    Send a Message
+                  </h2>
+                </div>
+                
                 <form className="space-y-6">
                   <div>
                     <label
@@ -98,7 +126,7 @@ export default function EnContact() {
                       type="text"
                       id="name"
                       name="name"
-                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent transition-all"
+                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-accent/30 focus:border-accent transition-all"
                       placeholder="Your name"
                     />
                   </div>
@@ -114,7 +142,7 @@ export default function EnContact() {
                       type="email"
                       id="email"
                       name="email"
-                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent transition-all"
+                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-accent/30 focus:border-accent transition-all"
                       placeholder="your@email.com"
                     />
                   </div>
@@ -130,14 +158,14 @@ export default function EnContact() {
                       id="message"
                       name="message"
                       rows={6}
-                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent transition-all resize-none"
+                      className="w-full px-4 py-3 border border-border rounded-lg bg-background focus:outline-none focus:ring-2 focus:ring-accent/30 focus:border-accent transition-all resize-none"
                       placeholder="Your message"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full md:w-auto px-8 py-3 bg-primary text-primary-foreground font-medium rounded-lg hover:bg-secondary transition-colors"
+                    className="w-full md:w-auto px-8 py-3.5 bg-primary text-primary-foreground font-medium rounded-lg hover:bg-primary/90 transition-all shadow-sm hover:shadow-md"
                   >
                     Send
                   </button>
@@ -148,22 +176,28 @@ export default function EnContact() {
         </section>
       </main>
 
-      <footer className="bg-background border-t border-border">
+      <footer className="border-t border-border/60 bg-primary/[0.02] mt-24">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-8">
-            <p className="text-sm text-text-secondary">
-              © 2026 Evgenia Topolova. All rights reserved.
-            </p>
-            <div className="flex gap-6">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-6">
+            <div className="flex items-center gap-3">
+              <div className="w-1 h-1 rounded-full bg-accent"></div>
+              <div className="text-sm text-text-secondary">
+                © 2026 Evgenia Topolova
+              </div>
+            </div>
+            <div className="flex items-center gap-6">
               <Link href="/en" className="text-sm text-text-secondary hover:text-accent transition-colors">
                 Home
               </Link>
+              <span className="text-text-secondary/30">•</span>
               <Link href="/en/about" className="text-sm text-text-secondary hover:text-accent transition-colors">
                 About
               </Link>
+              <span className="text-text-secondary/30">•</span>
               <Link href="/en/projects" className="text-sm text-text-secondary hover:text-accent transition-colors">
                 Projects
               </Link>
+              <span className="text-text-secondary/30">•</span>
               <Link href="/en/contact" className="text-sm text-text-secondary hover:text-accent transition-colors">
                 Contact
               </Link>
