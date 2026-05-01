@@ -6,25 +6,33 @@ export function Education() {
   ];
 
   return (
-    <section className="py-24 bg-bg-subtle">
+    <section className="py-24 bg-background">
       <div className="max-w-5xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-16">
           <div className="inline-block">
-            <div className="h-0.5 bg-accent/60 w-16 mx-auto mb-4"></div>
+            <div className="flex items-center justify-center gap-2 mb-4">
+              <div className="h-0.5 bg-accent w-8"></div>
+              <div className="w-1 h-1 rounded-full bg-accent"></div>
+              <div className="h-0.5 bg-accent w-8"></div>
+            </div>
             <h2 className="text-4xl font-bold text-primary">
               Образование
             </h2>
           </div>
         </div>
 
-        <ul className="space-y-4">
-          {items.map((item, index) => (
-            <li key={index} className="flex items-start gap-3">
-              <span className="text-accent mt-1.5">•</span>
-              <span className="text-lg text-foreground leading-relaxed">{item}</span>
-            </li>
-          ))}
-        </ul>
+        <div className="bg-primary/[0.02] border border-border rounded-lg p-8">
+          <ul className="space-y-6">
+            {items.map((item, index) => (
+              <li key={index} className="flex items-start gap-4">
+                <div className="flex-shrink-0 mt-2">
+                  <div className="w-1.5 h-1.5 rounded-full bg-accent"></div>
+                </div>
+                <span className="text-lg text-foreground leading-relaxed">{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

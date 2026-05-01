@@ -18,26 +18,38 @@ export function Directions() {
   ];
 
   return (
-    <section className="py-24 bg-bg-subtle">
+    <section className="py-24 bg-primary/[0.02]">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-16">
           <div className="inline-block">
-            <div className="h-0.5 bg-accent/60 w-16 mx-auto mb-4"></div>
+            <div className="flex items-center justify-center gap-2 mb-4">
+              <div className="h-0.5 bg-accent w-8"></div>
+              <div className="w-1 h-1 rounded-full bg-accent"></div>
+              <div className="h-0.5 bg-accent w-8"></div>
+            </div>
             <h2 className="text-4xl font-bold text-primary">
               Направления
             </h2>
           </div>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 lg:gap-12">
+        <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
           {directions.map((direction, index) => (
-            <div key={index} className="space-y-4">
-              <h3 className="text-xl font-semibold text-primary">
-                {direction.title}
-              </h3>
-              <p className="text-secondary leading-relaxed">
-                {direction.description}
-              </p>
+            <div 
+              key={index} 
+              className="group bg-background border border-border hover:border-accent/40 rounded-lg p-8 transition-all hover:shadow-sm"
+            >
+              <div className="space-y-4">
+                <div className="inline-block">
+                  <h3 className="text-xl font-semibold text-primary mb-2">
+                    {direction.title}
+                  </h3>
+                  <div className="h-0.5 bg-accent/40 w-12 group-hover:w-16 transition-all"></div>
+                </div>
+                <p className="text-secondary leading-relaxed">
+                  {direction.description}
+                </p>
+              </div>
             </div>
           ))}
         </div>

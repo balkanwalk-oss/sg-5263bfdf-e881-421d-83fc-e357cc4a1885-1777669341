@@ -32,11 +32,15 @@ export function Projects() {
   ];
 
   return (
-    <section className="py-24 bg-muted/30">
+    <section className="py-24 bg-background">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-16">
           <div className="inline-block">
-            <div className="h-0.5 bg-accent/60 w-16 mx-auto mb-4"></div>
+            <div className="flex items-center justify-center gap-2 mb-4">
+              <div className="h-0.5 bg-accent w-8"></div>
+              <div className="w-1 h-1 rounded-full bg-accent"></div>
+              <div className="h-0.5 bg-accent w-8"></div>
+            </div>
             <h2 className="text-4xl font-bold text-primary">
               Проекты
             </h2>
